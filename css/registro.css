@@ -1,0 +1,114 @@
+.main {
+    padding: 50px 0;
+}
+
+.containers {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #f2f2f2;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.forms-titles {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.forms-labels {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.forms-inputs {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.forms-inputs:focus {
+    outline: none;
+    border-color: #8dc84b;
+}
+
+.forms-buttons {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-right: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #8dc84b;
+    color: #ffffff;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.forms-buttons:hover {
+    background-color: #6b9e3b;
+}
+
+.forms-links {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+    color: #8dc84b;
+    text-decoration: none;
+}
+
+.errors {
+    background-color: #ffcccc;
+    color: #cc0000;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.forms-buttons {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-right: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #8dc84b;
+    color: #ffffff;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.forms-buttons:hover {
+    background-color: #6b9e3b;
+}
+
+.btn-reset {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f0f0f0;
+    color: #333333;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-reset:hover {
+    background-color: #cccccc;
+}
+
+.forms-links {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 16px;
+    color: #8dc84b;
+    text-decoration: none;
+}
